@@ -1,0 +1,9 @@
+com\nimbleways\springboilerplate\controllers\MyControllerIntegrationTests.class
+com\nimbleways\springboilerplate\services\ProductProcessorFactoryTest.class
+com\nimbleways\springboilerplate\utils\StaticLogbackAppender.class
+com\nimbleways\springboilerplate\utils\TestUtils.class
+com\nimbleways\springboilerplate\services\processor\SeasonalProductProcessorTest.class
+com\nimbleways\springboilerplate\utils\Annotations\UnitTest.class
+com\nimbleways\springboilerplate\ApplicationIntegrationTests.class
+com\nimbleways\springboilerplate\services\ProductServiceTest.class
+com\nimbleways\springboilerplate\services\processor\NormalProductProcessorTest.class
